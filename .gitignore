@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Kaggle/raw competition data
+task1/
+task2/
+data/
+*.jsonl
+
+# Model artifacts and caches
+models/
+checkpoints/
+checkpoint*/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.pkl
+*.joblib
+*.model
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local/system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

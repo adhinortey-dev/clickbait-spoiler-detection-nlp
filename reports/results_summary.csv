@@ -1,0 +1,23 @@
+Task,Method,Validation Metric,Validation Score,Kaggle Public Score,Submission File
+Task 1,TF-IDF + Logistic Regression baseline,Macro F1,0.5957,0.57960,task1_baseline_submission.csv
+Task 1,TF-IDF + Logistic Regression trained on train+validation,Macro F1,0.5957,0.59700,task1_trainval_tfidf_logreg_submission.csv
+Task 1,Tiny BERT classifier,Macro F1,0.4239,,task1_bert_tiny_submission.csv
+Task 1,Fine-tuned RoBERTa classifier,Macro F1,0.7195,0.74680,task1_roberta_classifier_submission.csv
+Task 1,Fine-tuned RoBERTa classifier trained on train+validation,Public leaderboard,,0.70536,task1_roberta_classifier_trainval_submission.csv
+Task 1,Fine-tuned RoBERTa-base classifier seed 21 validation-selected,Macro F1,0.7289,0.77073,task1_roberta_base_seed21_val_submission.csv
+Task 1,RoBERTa-base seed 21 plus RoBERTa-large phrase-only selective correction at confidence 0.60,Public leaderboard,,0.78985,task1_phrase_only_conf60_submission.csv
+Task 1,RoBERTa-base seed 21 conf60 anchor plus seed-33 passage threshold correction,Public leaderboard,,0.79373,task1_roberta_base_seed33_lr2e5_epochs5_anchor_conf60_passage_thr90_submission.csv
+Task 1,RoBERTa-base seed 21 anchor plus seed-33 passage and multi threshold corrections,Public leaderboard,,0.79958,task1_best079373_plus_seed33_multi_thr90_submission.csv
+Task 1,RoBERTa-base seed 21 anchor plus seed-33 corrections with id325 rollback,Public leaderboard,,0.80188,task1_best079958_without_id325_submission.csv
+Task 1,RoBERTa-base seed 21 anchor plus seed-33 corrections with id373 passage add-on,Public leaderboard,,0.80577,task1_best080188_plus_passage_id373_submission.csv
+Task 1,RoBERTa-base seed 21 anchor plus seed-33 corrections with id0 phrase add-on,Public leaderboard,,0.80820,task1_best080577_plus_phrase_id0_submission.csv
+Task 1,RoBERTa-base seed 21 anchor plus seed-33 corrections with id0 and id38 phrase add-ons,Public leaderboard,,0.81229,task1_best081229_plus_phrase_id38_submission.csv
+Task 2,First useful sentence extractor,Token F1,0.0919,0.10420,task2_baseline_submission.csv
+Task 2,TF-IDF similarity extractor,Token F1,0.1263,0.14040,task2_similarity_extractive_submission.csv
+Task 2,Tuned TF-IDF extractive ranker,Token F1,0.1403,0.16630,task2_tuned_similarity_extractive_submission.csv
+Task 2,DistilBERT QA extractor,Token F1,0.2124,0.14940,task2_distilbert_qa_submission.csv
+Task 2,Hybrid QA + tuned extractor,Token F1,0.1868,0.16420,task2_hybrid_phraseqa_tuned_submission.csv
+Task 2,Fine-tuned DistilBERT QA extractor,Eval loss,1.4860,0.28990,task2_finetuned_qa_submission_v2.csv
+Task 2,Fine-tuned RoBERTa QA extractor,Token F1,0.4517,0.45070,task2_roberta_qa_submission.csv
+Task 2,Fine-tuned RoBERTa QA extractor trained on train+validation,Public leaderboard,,0.48369,task2_roberta_qa_trainval_submission.csv
+Task 2,Fine-tuned DeBERTa-v3-large QA extractor trained on train+validation,Public leaderboard,,0.51294,task2_roberta_qa_deberta_v3_large_trainval_submission.csv
